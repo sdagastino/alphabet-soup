@@ -1,4 +1,4 @@
-package com.wordsearch.controller;
+Wordpackage com.wordsearch.controller;
 
 import java.util.List;
 import org.springframework.beans.factory.annotation.Autowired;
