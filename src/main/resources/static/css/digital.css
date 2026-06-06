@@ -1,0 +1,41 @@
+.button {
+	border: 1px black solid;
+	font-family: Osaka, verdana, Sans-Serif;
+	font-size: 12px;
+	font-weight: bold;
+	-webkit-border-radius: .5em; 
+	-moz-border-radius: .5em;
+	border-radius: .5em;
+	-webkit-box-shadow: 0 1px 1px rgba(0,0,0,.2);
+	-moz-box-shadow: 0 1px 1px rgba(0,0,0,.2);
+	box-shadow: 0 1px 1px rgba(0,0,0,.2);
+	background-color: white;
+}
+
+body {
+	background-image: linear-gradient(to right top, #8e44ad 0%, #3498db 120%);
+	padding-top: 1px;
+	margin-top: -1px;
+}
+
+.topBanner {
+	padding-top: 1px;
+	margin-top: -3px;		
+	background-size: 970px 240px;
+	background-repeat: no-repeat;
+	height: 240px;			
+}	
+
+.mainDiv {
+	background-color: #ffffff;
+	margin-top: -10px;
+	margin-left: auto;
+	margin-right: auto;
+	margin-top: 0;
+	width: 970px;
+	height: 150%;
+}
+
+
+
+	

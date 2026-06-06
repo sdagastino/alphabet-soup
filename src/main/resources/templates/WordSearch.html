@@ -1,0 +1,53 @@
+<html>
+	<head>
+	    <title>Word Match</title>
+	    <!-- NO CACHE META TAG -->
+	    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+	    <meta http-equiv="Pragma" content="no-cache">
+	    <meta http-equiv="Expires" content="0">
+		<link rel="Stylesheet" href="css/digital.css" type="text/css"/>
+		<script type="text/javascript" src="js/JQuery-3.7.1.js"></script>
+		<script type="text/javascript" src="js/WordSearch.js"></script>
+		<style>		
+			.topBanner {
+				padding-top: 1px;
+				margin-top: -3px;		
+				background-image: url("images/MountainBackground.jpg");
+				background-size: 970px 235px;
+				background-repeat: no-repeat;
+				height: 210px;			
+			}		
+		</style>	
+	</head>
+	<body>
+		<div class="mainDiv">
+			<div class="topBanner">
+			</div>
+			<div id="mainContent" class="mainContent">
+				<div style="padding-left: 50px;">
+					<h2>Upload Word Puzzle File</h2>
+					<form id="fileUploadForm">
+						<p>Display Results Type:</p>
+						<label>
+						  <input type="radio" name="displayType" id="displayType" value="1"> Display All Letters Coordinates
+						</label>
+						<br/>
+						<label>
+						  <input type="radio" name="displayType" id="displayType" value="2"> Display First and Last
+						</label>
+						<br/>
+						<br/>
+					    <label for="fileInput">Choose File:</label><br>
+					    <input type="file" id="fileInput" name="inputWordFile" required><br><br>
+	
+					    <button type="submit" class="button" id="btnSubmit">Upload</button>
+					</form>
+	
+					<h3 id="uploadStatus" style="color: blue;"></h3>				
+					<br/>
+					<br/>
+				</div>
+			</div>		
+		</div>	
+	</body>
+</html>
